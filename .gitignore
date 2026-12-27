@@ -1,0 +1,14 @@
+.DS_Store
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+.build/
+dist/
+*.app/
+*.dmg
+*.zip
+*.xcuserstate
+*.swp
+.env
+.env.*
+!*.example
