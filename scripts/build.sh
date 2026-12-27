@@ -21,6 +21,8 @@ BUNDLE="$STAGE/Loop Study.app"
 mkdir -p "$BUNDLE/Contents/MacOS" "$BUNDLE/Contents/Resources"
 cp "$PLIST" "$BUNDLE/Contents/Info.plist"
 EXECUTABLE="$(/usr/libexec/PlistBuddy -c 'Print CFBundleExecutable' "$PLIST")"
+ICON="$(/usr/libexec/PlistBuddy -c 'Print CFBundleIconFile' "$PLIST")"
+[[ -f "$ROOT/Resources/$ICON" ]] || { echo "Missing app icon: $ICON" >&2; exit 1; }
 if [[ -d "$ROOT/Resources" ]]; then
   /usr/bin/ditto "$ROOT/Resources" "$BUNDLE/Contents/Resources"
   rm -f "$BUNDLE/Contents/Resources/Info.plist"

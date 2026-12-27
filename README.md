@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Resources/LoopStudyLogo.png" alt="Loop Study icon: a navy paw inside a teal circular loop" width="128" height="128">
+</p>
+
 # Loop Study
 
 **A gentle interruption for the moments when you meant to study.**
